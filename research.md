@@ -65,8 +65,8 @@ D Munro, N Ehsan, SM Esmaeili-Fard, A Gusev, AA Palmer, P Mohammadi.<br>
 - [***Data-driven RNA phenotyping captures genetically regulated dimensions of the transcriptome.***](https://pmc.ncbi.nlm.nih.gov/articles/PMC12239606/)<br>
 *Preprint, 2026.*
 
-## Deep learning, allele-specific signals, and personalized medicine
+## Deep learning and allele-specific expression
 
-We are interested in how foundation models and other deep learning systems can be combined with mechanistic and statistical models in integrative genomics, rather than treated as stand-alone predictors. A particular emphasis is allele-specific signal, where personal-genome context, cis-regulatory variation, and transcriptome-derived measurements can be used together to evaluate what these models capture about regulatory function.
+We are interested in how sequence-based deep learning models can complement mechanistic and statistical models in regulatory genomics. Our focus is on allele-specific expression, where personal-genome context and cis-regulatory variation offer a natural setting for studying how genetic variants change gene regulation within an individual.
 
-This is an active area of work in the lab. We are exploring how sequence-based deep learning and foundation models can be fused with more conventional genomics models to improve interpretation of personal genomes and push the envelope in personalized medicine, while remaining grounded in interpretable biological and statistical structure.
+This work builds on our long-standing research on allelic expression and regulatory effect sizes, and it remains grounded in interpretable biological and statistical models.

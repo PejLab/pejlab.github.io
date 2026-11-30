@@ -12,7 +12,13 @@ If you are interested in working with us, send your CV or resume to [pejmanm@uw.
 
 We are especially interested in applicants with strong scientific programming experience and interests spanning genomics, statistical genetics, machine learning, bioinformatics, optimization, or probabilistic modeling.
 
-If you are interested in graduate work in the lab, you must first be admitted through a relevant UW graduate program. Related options include [Seattle-MCB](https://mcb-seattle.edu/) and [UW Genome Sciences](https://www.gs.washington.edu/academics/gradprogram/index.htm). If you are interested in working with us, you are welcome to mention Dr. Mohammadi in your application. Feel free to reach out before applying.
+---
+
+### For prospective graduate students
+
+We are always on the lookout for strong graduate students. Students admitted to any UW graduate program can generally do their research in the lab, so the first step is to apply to, and be admitted by, the program that best fits your background. Relevant programs include [Seattle-MCB](https://mcb-seattle.edu/), [UW Genome Sciences](https://www.gs.washington.edu/academics/gradprogram/index.htm), [UW Biostatistics](https://www.biostat.washington.edu/academics/phd), [UW Computer Science (Allen School)](https://www.cs.washington.edu/academics/graduate/phd-program/), and [UW Biomedical Informatics and Medical Education (BIME)](https://bime.uw.edu). You are welcome to mention Dr. Mohammadi in your application.
+
+Please apply and get admitted before reaching out about joining the lab. Once you are in a UW program, we are happy to talk about rotations and research projects.
 
 ---
 

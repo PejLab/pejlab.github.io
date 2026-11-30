@@ -35,19 +35,6 @@
     and Computational Biology at Princeton University with Mona Singh.
     <a href="https://danmun.ro/">Personal website</a>
 
-- name: Yan Hao
-  title: Staff Scientist
-  image: Yan_Hao_gray.jpg
-  bio: >-
-    Yan joined the lab as a staff scientist in 2024, focusing on the application
-    of statistical machine learning models to analyze single-cell spatial
-    transcriptomics and genomics within clinical trial datasets. Prior to this
-    role, she concentrated her research on functional genomics, aiming to
-    discover new drug targets for neurological disorders, immune diseases, and
-    cancers. Yan holds a PhD in Cellular Biology from the University of Michigan
-    and a Master's degree in Computer Science from Georgia Tech. Her
-    postdoctoral work was conducted at AbbVie.
-
 - name: Mehdi Esmaeili-Fard
   title: Postdoc
   image: Mehdi_gray.jpg
@@ -86,20 +73,6 @@
     common variants in antibody deficiencies and was supervised by Chris Wallace
     at the MRC Biostatistics Unit, Cambridge. He is also interested in workflow
     automation and reproducibility.
-
-- name: Kaushik Ram Ganapathy
-  title: PhD Student
-  image: Kaushik_gray.jpeg
-  bio: >-
-    Kaushik joined the lab in 2021 and is a second-year graduate student. His
-    thesis project involves developing methods for rare variant outlier
-    detection. He is interested in using data science to help improve human
-    health. Before joining Scripps, he co-founded and led GeoACT, a project to
-    model COVID-19 spread in schools working at the San Diego Supercomputer
-    Center with Dr. Ilya Zaslavsky. Kaushik holds a B.S. in Data Science from
-    the Halicioglu Data Science Institute, UC San Diego.
-    <a href="https://scholar.google.com/citations?user=Tji0LIwAAAAJ&hl=en">Google Scholar</a>
-    | <a href="https://www.linkedin.com/in/kaushik-ram-ganapathy/">LinkedIn</a>
 
 - name: Michael Yung
   title: PhD Student
