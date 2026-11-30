@@ -53,17 +53,18 @@ N Ehsan, Bence M Kotis, SE Castel, EJ Song, N Mancuso, P Mohammadi.<br>
 
 RNA sequencing supports a wide range of phenotypes beyond bulk gene expression, including isoform usage, allele-specific expression, splicing, alternative polyadenylation, transcription initiation, and RNA stability. We develop extensible computational frameworks that turn these measurements into coherent quantitative phenotypes and analyze them jointly with genetic data.
 
-This work is closely tied to our efforts in complex trait genetics. By expanding the set of RNA-derived phenotypes that can be mapped and integrated with association studies, we improve the biological interpretation of GWAS signals and create more informative entry points for TWAS, colocalization, and downstream mechanistic analyses. Recent work in this area includes Pantry and the LaDDR preprint on data-driven RNA phenotyping.
+This work is closely tied to our efforts in complex trait genetics. By expanding the set of RNA-derived phenotypes that can be mapped and integrated with association studies, we improve the biological interpretation of GWAS signals and create more informative entry points for TWAS, colocalization, and downstream mechanistic analyses. Recent work in this area includes Pantry and LaDDR, our framework for data-driven RNA phenotyping.
 
 Representative public resources and collaborations include [Pantry](https://pantry.pejlab.org/), [RatGTEx](https://ratgtex.org/), and other large-scale efforts spanning functional genomics, population genetics, and translational genomics.
 
-Selected publication:
+Selected publications:
 
 - [***Multimodal analysis of RNA sequencing data powers discovery of complex trait genetics.***](https://www.nature.com/articles/s41467-024-54840-8)<br>
 D Munro, N Ehsan, SM Esmaeili-Fard, A Gusev, AA Palmer, P Mohammadi.<br>
 *Nature Communications, 2024.*
-- [***Data-driven RNA phenotyping captures genetically regulated dimensions of the transcriptome.***](https://pmc.ncbi.nlm.nih.gov/articles/PMC12239606/)<br>
-*Preprint, 2026.*
+- [***Data-driven RNA phenotyping captures genetically regulated dimensions of the transcriptome.***](https://doi.org/10.1016/j.ajhg.2026.06.005)<br>
+D Munro, A Gusev, AA Palmer, P Mohammadi.<br>
+*American Journal of Human Genetics, 2026.*
 
 ## Deep learning and allele-specific expression
 
