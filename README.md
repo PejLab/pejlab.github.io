@@ -29,4 +29,4 @@ The older GitHub Pages gem stack in `Gemfile` is still the production source of 
 
 ## Link previews (share images)
 
-`_includes/head.html` sets the page title and the Open Graph and Twitter tags used for link previews. A page can set `description:` and `image:` (a 1200×630 PNG) in its front matter. Without an `image:`, previews show the small PejLab icon. The hiring cards in `assets/images/share/` come from `docs/share-cards/`: edit `make.py` and run it from that folder with Python Playwright installed.
+`_includes/head.html` sets the page title and the Open Graph and Twitter tags used for link previews. A page can set `description:`, `image:` and `share_title:` (the headline for previews only) (a 1200×630 PNG) in its front matter. Without an `image:`, previews show the small PejLab icon. The hiring cards in `assets/images/share/` come from `docs/share-cards/`: edit `make.py` and run it from that folder with Python Playwright installed.

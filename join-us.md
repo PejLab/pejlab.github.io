@@ -2,6 +2,7 @@
 layout: page
 title: Join Us!
 permalink: /join-us/
+share_title: "We're hiring: Data Scientist & Senior Data Scientist, Seattle Children's"
 image: /assets/images/share/hiring-join-us.png
 description: "We're hiring a Data Scientist or Senior Data Scientist in collaborative computational biology at Seattle Children's Research Institute. Also: how grad students and postdocs can join the lab."
 ---
