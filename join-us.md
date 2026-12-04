@@ -4,7 +4,12 @@ title: Join Us!
 permalink: /join-us/
 ---
 
-<div class="emphasis-box">We are not currently running an open search, but we are always interested in exceptional candidates.</div>
+<div class="emphasis-box">We are hiring!
+<ul>
+<li><a href="{{ '/join-us/data-scientist/' | relative_url }}">Data Scientist</a></li>
+<li><a href="{{ '/join-us/senior-data-scientist/' | relative_url }}">Senior Data Scientist</a></li>
+</ul>
+<p class="emphasis-small">One collaborative computational biology position at the Ben Towne Center for Childhood Cancer and Blood Disorders Research, Seattle Children's Research Institute, posted at two levels. The official Seattle Children's posting is on its way; until then, apply by email as described in each ad.</p></div>
 
 The Genomic Data Modeling lab is based at the Seattle Children’s Research Institute and the University of Washington in Seattle. We work at the interface of statistical machine learning, probabilistic modeling, regulatory genomics, transcriptomics, and human disease genetics.
 
