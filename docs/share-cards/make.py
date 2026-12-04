@@ -1,5 +1,6 @@
 from playwright.sync_api import sync_playwright
 import os
+VERSION = "v2"  # bump when cards change, so LinkedIn and others fetch the new image
 cards = {
  "hiring-data-scientist": ("Data Scientist", "$110k–$165k", "pejlab.org/join-us/data-scientist"),
  "hiring-senior-data-scientist": ("Senior Data Scientist", "$133k–$199k", "pejlab.org/join-us/senior-data-scientist"),
@@ -12,5 +13,5 @@ with sync_playwright() as p:
         html = tpl.replace("{{TITLE}}",title).replace("{{PAY}}",pay).replace("{{URL}}",url).replace("{{SMALL}}", "small" if "&amp;" in title else "")
         open(f"{name}.html","w").write(html)
         pg.goto(f"file://{os.getcwd()}/{name}.html"); pg.wait_for_timeout(200)
-        pg.screenshot(path=f"../../assets/images/share/{name}.png")
+        pg.screenshot(path=f"../../assets/images/share/{name}-{VERSION}.png")
     b.close()

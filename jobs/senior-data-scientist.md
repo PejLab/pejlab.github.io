@@ -2,7 +2,7 @@
 layout: page
 title: Senior Data Scientist, Collaborative Computational Biology
 permalink: /join-us/senior-data-scientist/
-image: /assets/images/share/hiring-senior-data-scientist.png
+image: /assets/images/share/hiring-senior-data-scientist-v2.png
 description: "Senior Data Scientist at the Ben Towne Center, Seattle Children's Research Institute: lead the computational side of cancer and blood-disorder collaborations. In person in Seattle, $133k–$199k."
 ---
 
