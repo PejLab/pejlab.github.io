@@ -2,6 +2,8 @@
 layout: page
 title: Data Scientist, Collaborative Computational Biology
 permalink: /join-us/data-scientist/
+image: /assets/images/share/hiring-data-scientist.png
+description: "Data Scientist at the Ben Towne Center, Seattle Children's Research Institute: a computational partner for cancer and blood-disorder labs. In person in Seattle, $110k–$165k."
 ---
 
 <div class="job-note">The official Seattle Children's posting is on its way. Until it is live, apply by email as described under <a href="#how-to-apply">How to apply</a>. This is one position posted at two levels; see also the <a href="{{ '/join-us/senior-data-scientist/' | relative_url }}">Senior Data Scientist</a> ad.</div>

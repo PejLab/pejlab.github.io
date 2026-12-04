@@ -2,6 +2,8 @@
 layout: page
 title: Join Us!
 permalink: /join-us/
+image: /assets/images/share/hiring-join-us.png
+description: "We're hiring a Data Scientist or Senior Data Scientist in collaborative computational biology at Seattle Children's Research Institute. Also: how grad students and postdocs can join the lab."
 ---
 
 The Genomic Data Modeling lab is based at the Seattle Children’s Research Institute and the University of Washington in Seattle. We work at the interface of statistical machine learning, probabilistic modeling, regulatory genomics, transcriptomics, and human disease genetics.
