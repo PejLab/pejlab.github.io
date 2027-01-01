@@ -40,6 +40,9 @@ exclude:
   - tests/
   - vendor/
 
+# Shows the hiring line on the home page. Set to false when the position is filled.
+hiring: true
+
 scholar_url: &scholar https://scholar.google.com/citations?hl=en&user=PCZVnXYAAAAJ&view_op=list_works&sortby=pubdate
 
 # Main menu, in order. Each item is a title and a URL; "How to find us" is in the footer.

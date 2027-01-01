@@ -3,6 +3,7 @@
 require "yaml"
 Encoding.default_external = Encoding::UTF_8
 require "tmpdir"
+require "fileutils"
 
 ROOT = File.expand_path("..", __dir__)
 SITE = File.join(ROOT, "_site")
@@ -129,5 +130,95 @@ class SiteTest < Minitest::Test
     html = page("/join-us/data-scientist/")
     assert_match(/og:image" content="[^"]*hiring-data-scientist-v2\.png"/, html)
     assert_includes html, 'twitter:card" content="summary_large_image"'
+  end
+
+  HERO_SENTENCE = "Statistical machine learning for regulatory genomics, transcriptomics and rare disease, at Seattle Children's Research Institute and the University of Washington."
+  AREAS = ["Rare disease genomics", "Regulatory genomics", "Multimodal transcriptomics",
+           "Complex trait genetics", "Deep learning and personal genomes"].freeze
+
+  def slugify(name) = name.downcase.gsub(/[^a-z0-9]+/, "-").gsub(/\A-|-\z/, "")
+
+  def hero(html) = html[/<section class="hero\b.*?<\/section>/m] || flunk("no hero section")
+  def section_by_id(html, id) = html[/<section\b[^>]*id="#{id}".*?<\/section>/m] || flunk("no section ##{id}")
+  def cards(html) = section_by_id(html, "people").scan(/<li class="person-card">(.*?)<\/li>/m).map(&:first)
+
+  # Copies the site source to a temp dir, lets the block change it, builds it; returns the built dir.
+  def build_variant
+    src = Dir.mktmpdir("pejlab-src")
+    Dir.children(ROOT).reject { |c| %w[_site vendor .git .superpowers .jekyll-cache].include?(c) }
+       .each { |c| FileUtils.cp_r(File.join(ROOT, c), src) }
+    yield src
+    dest = Dir.mktmpdir("pejlab-site")
+    ok = system("bundle", "exec", "jekyll", "build", "-q", "-s", src, "-d", dest)
+    assert ok, "variant build failed"
+    dest
+  end
+
+  def site_without_last_member_image
+    @site_without_image ||= build_variant do |src|
+      f = File.join(src, "_data/members.yml")
+      data = YAML.load_file(f)
+      data.last.delete("image")
+      File.write(f, data.to_yaml)
+    end
+  end
+
+  def test_home_hero
+    h = hero(page("/"))
+    assert_equal 1, page("/").scan(/<h1\b/).size
+    assert_equal "Genomic Data Modeling Lab", text(h[/<h1\b.*?<\/h1>/m])
+    assert_includes text(h), HERO_SENTENCE
+    hire = links(h).find { |href, _| href == "/join-us/" }
+    assert hire, "no hiring link"
+    assert_includes hire.last, "Data Scientist or Senior Data Scientist"
+  end
+
+  def test_home_tracks_svg
+    svg = page("/")[/<svg\b[^>]*class="band-tracks"[^>]*>/] or flunk("no band-tracks svg")
+    assert_includes svg, 'aria-hidden="true"'
+  end
+
+  def test_work_areas
+    sec = section_by_id(page("/"), "what-we-work-on")
+    assert_equal AREAS, sec.scan(/<h3\b.*?<\/h3>/m).map { text(_1) }
+    assert links(sec).any? { |href, _| href == "/research/" }
+  end
+
+  def test_home_people_grid
+    c = cards(page("/"))
+    assert_equal members.map { _1["name"] }, c.map { text(_1[/<span class="person-card-name">.*?<\/span>/m]) }
+    members.zip(c).each do |m, card|
+      assert_includes card, %(href="/people/##{slugify(m["name"])}")
+      assert_includes text(card), m["title"]
+    end
+  end
+
+  def test_home_alumni_names
+    sec = section_by_id(page("/"), "people")
+    para = sec[/<p class="alumni-names">.*?<\/p>/m] or flunk("no alumni names")
+    assert_equal alumni.map { _1["name"] }.join(", "), text(para)
+    assert links(sec).any? { |href, _| href == "/people/#alumni" }
+  end
+
+  def test_home_dropped_sections
+    html = page("/")
+    ["group_pic.jpg", "Research at a glance", "Selected tools and data", "Recent highlights", "<details"].each do |gone|
+      refute_includes html, gone
+    end
+  end
+
+  def test_member_without_image
+    site = site_without_last_member_image
+    last = cards(page("/", site: site)).last
+    assert_includes text(last), members.last["name"]
+    assert_includes text(last), members.last["title"]
+    refute_includes last, "<img"
+  end
+
+  def test_hiring_off
+    site = build_site([File.join(ROOT, "tests/hiring_off.yml")])
+    h = hero(page("/", site: site))
+    refute links(h).any? { |href, _| href == "/join-us/" }
+    refute_match(/<p\b[^>]*>\s*<\/p>/, h)
   end
 end

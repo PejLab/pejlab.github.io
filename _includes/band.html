@@ -1,6 +1,9 @@
 <div class="band">
   {%- include header.html -%}
-  {%- if page.layout != "home" and page.title -%}
+  {%- if page.layout == "home" -%}
+    {%- include band-tracks.html -%}
+    {%- include hero.html -%}
+  {%- elsif page.title -%}
     <div class="band-title wrap"><h1>{{ page.title | escape }}</h1></div>
   {%- endif -%}
 </div>
