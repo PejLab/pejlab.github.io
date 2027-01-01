@@ -108,6 +108,7 @@ permalink: /
 
 <details class="alumni-toggle">
   <summary>Alumni</summary>
+  <p class="alumni-note">Where people went next is a snapshot from when we last updated this list (December 2026), so some of it will be out of date.</p>
   {% for person in site.data.alumni %}
     <div class="alum">
       <div class="person-info">

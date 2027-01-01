@@ -28,6 +28,8 @@
 
 - name: Carlos Avendaño
   title: PhD Student rotation
+  bio: >-
+    Now: PhD student in Molecular &amp; Cellular Biology at the University of Washington
 
 - name: Sarah Silverstein
   title: MD-PhD Student (joint with the Bönnemann Lab, NIH)
@@ -35,6 +37,8 @@
 - name: Robert Vogel
   title: Staff Scientist
   image: robert_vogel.jpg
+  bio: >-
+    Now: Bioinformatics Programmer at UC San Diego
 
 - name: Eric Lu
   title: Research Assistant
@@ -42,12 +46,14 @@
     Now: MIT Biomedical Engineering PhD program
 
 - name: Athena Tsu
-  title: Research Assistant
+  title: Research Assistant (joint with the Lappalainen Lab)
   bio: >-
     Now: NYU MD-PhD program
 
 - name: Ayomikun Akinrinade
   title: PhD Student rotation
+  bio: >-
+    Now: PhD student in Genome Sciences at the University of Washington
 
 - name: Shiyi Wang
   title: PhD Student (joint with the Torbett Lab)
@@ -59,25 +65,33 @@
 
 - name: Mahdieh Labani
   title: PhD Student (joint with the Rokny Lab, UNSW Sydney)
+  bio: >-
+    Now: Senior Data Scientist at Domain (Sydney)
 
 - name: Mahdi Shafiei
   title: PhD Student rotation
+  bio: >-
+    Now: Completing his PhD at Scripps Research
 
 - name: Eric Song
   title: Undergraduate Researcher
   bio: >-
-    Now: UC San Diego MS in Computer Science
+    Next: MS in Computer Science at UC San Diego (2025)
 
 - name: Sarah Benkoussa
   title: Undergraduate Researcher
+  bio: >-
+    Now: AI/ML Specialist at AWS
 
 - name: Elise Flynn
   title: PhD Student (joint with the Lappalainen Lab, Columbia University)
+  bio: >-
+    Now: Data Lead, AI/ML at the Chan Zuckerberg Biohub
 
 - name: Marcela Mendoza
   title: Postdoc
   bio: >-
-    Now: ECOSUR
+    Now: Data Scientist at Kairos Power
 
 - name: Huiwen Lu
   title: Graduate Student
@@ -85,7 +99,7 @@
 - name: Yuren Dong
   title: Intern
   bio: >-
-    Now: Columbia University MS in Data Science Program
+    Now: Software Engineer at Meta, after an MS in Data Science at Columbia University
 
 - name: Adam May
   title: Intern
@@ -94,20 +108,28 @@
 
 - name: Jonah Einson
   title: PhD Student (joint with the Lappalainen Lab, Columbia University)
+  bio: >-
+    Now: Senior Scientist at Genscience
 
 - name: Ahmad Alimadadi
   title: Graduate Student
+  bio: >-
+    Now: Senior Bioinformatics Scientist at the La Jolla Institute for Immunology
 
 - name: Anant Gandhi
   title: Intern
+  bio: >-
+    Now: Senior Data Scientist at Indegene
 
 - name: Angela Hoang
   title: Intern
+  bio: >-
+    Now: Clinical Variant Curator at Natera
 
 - name: Bence Kotis
   title: Research Engineer
   bio: >-
-    Now: Red Hat
+    Next: Software Engineer at Red Hat
 
 - name: Christina Sousa
   title: Adjunct Research Assistant
@@ -119,3 +141,5 @@
 
 - name: Zhiran Chen
   title: Graduate Student
+  bio: >-
+    Next: MS in Computational Data Science at Carnegie Mellon University
