@@ -132,7 +132,7 @@ class SiteTest < Minitest::Test
     assert_includes html, 'twitter:card" content="summary_large_image"'
   end
 
-  HERO_SENTENCE = "Statistical machine learning for regulatory genomics, transcriptomics and rare disease, at Seattle Children's Research Institute and the University of Washington."
+  HERO_SENTENCE = "Statistical machine learning for regulatory genomics at Seattle Children's Research Institute and the University of Washington."
   AREAS = ["Rare disease genomics", "Regulatory genomics", "Multimodal transcriptomics",
            "Complex trait genetics", "Deep learning and personal genomes"].freeze
 
