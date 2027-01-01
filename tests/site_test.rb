@@ -221,4 +221,52 @@ class SiteTest < Minitest::Test
     refute links(h).any? { |href, _| href == "/join-us/" }
     refute_match(/<p\b[^>]*>\s*<\/p>/, h)
   end
+
+  ALUMNI_NOTE = "Where people went next is a snapshot from when we last updated this list, so some of it will be out of date."
+
+  def member_entry(html, name) = html[/<article\b[^>]*id="#{slugify(name)}".*?<\/article>/m] || flunk("no People entry for #{name}")
+  def alum_entries(html) = (html[/<section\b[^>]*id="alumni".*?<\/section>/m] || flunk("no #alumni")).scan(/<li class="alum">(.*?)<\/li>/m).map(&:first)
+
+  def test_people_members
+    html = page("/people/")
+    positions = members.map do |m|
+      e = member_entry(html, m["name"])
+      assert_includes text(e), m["name"]
+      assert_includes text(e), m["title"]
+      assert_includes text(e), text(m["bio"].to_s)[0, 40]
+      html.index(%(id="#{slugify(m["name"])}"))
+    end
+    assert_equal positions.sort, positions, "members out of file order"
+  end
+
+  def test_people_alumni
+    html = page("/people/")
+    sec = html[/<section\b[^>]*id="alumni".*?<\/section>/m] or flunk("no #alumni")
+    assert_includes text(sec), ALUMNI_NOTE
+    entries = alum_entries(html)
+    assert_equal alumni.size, entries.size
+    alumni.zip(entries).each do |a, e|
+      assert_includes text(e), a["name"]
+      assert_includes text(e), a["title"]
+      assert_includes text(e), text(a["bio"]) if a["bio"]
+    end
+  end
+
+  def test_alumnus_without_bio
+    idx = alumni.index { _1["name"] == "Mehreen Mughal" } or flunk("fixture alumnus missing")
+    assert_nil alumni[idx]["bio"]
+    refute_includes alum_entries(page("/people/"))[idx], "alum-bio"
+  end
+
+  def test_bio_html_paragraphs
+    e = member_entry(page("/people/"), "Pejman Mohammadi")
+    refute_match(/<p\b[^>]*>\s*<\/p>/, e)
+  end
+
+  def test_member_without_image_on_people_page
+    site = site_without_last_member_image
+    e = member_entry(page("/people/", site: site), members.last["name"])
+    assert_includes text(e), members.last["name"]
+    refute_includes e, "<img"
+  end
 end

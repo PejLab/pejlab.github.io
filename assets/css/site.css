@@ -155,6 +155,36 @@ hr { border: 0; border-top: 1px solid #D5E0DB; margin: 2em 0; }
 .alumni-names { max-width: 60em; color: var(--secondary); line-height: 1.75; margin: 0; }
 .alumni-names + .more-link { margin-top: 20px; }
 
+/* People page */
+.member {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 72ch);
+  gap: 0 36px;
+  padding: 40px 0;
+  border-top: 1px solid #D5E0DB;
+  scroll-margin-top: 24px;
+}
+.member:first-child { border-top: 0; padding-top: 0; }
+.member-photo { width: 180px; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; }
+.member-text { grid-column: 2; }
+.member h2 { margin: 0; font-size: 28px; }
+.member-role { margin: 4px 0 16px; color: var(--muted); font-weight: 500; }
+.bio p:last-child { margin-bottom: 0; }
+
+.alumni-note { margin: -8px 0 28px; max-width: 60ch; font-style: italic; color: var(--muted); }
+.alumni-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr));
+  gap: 22px 48px;
+}
+.alum span { display: block; }
+.alum-name { font-weight: 700; }
+.alum-role { font-size: 15px; color: var(--muted); }
+.alum-bio { margin-top: 2px; font-size: 15px; color: var(--secondary); }
+
 /* Footer */
 .site-footer { background: var(--evergreen); color: var(--on-dark); font-size: 15px; }
 .site-footer a { color: var(--mint); }
@@ -184,6 +214,9 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
   .hero h1 { font-size: 52px; }
   .hero-lede { font-size: 18px; margin-top: 24px; }
   .people-grid { gap: 28px 16px; }
+  .member { grid-template-columns: 1fr; padding: 32px 0; }
+  .member-photo { width: 140px; margin-bottom: 16px; }
+  .member-text { grid-column: 1; }
 }
 
 @media (max-width: 900px) {

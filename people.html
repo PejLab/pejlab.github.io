@@ -1,0 +1,43 @@
+---
+layout: default
+title: People
+permalink: /people/
+description: "Current members and alumni of the PejLab at Seattle Children's Research Institute and the University of Washington."
+---
+<section class="section">
+  <div class="wrap">
+    {%- for person in site.data.members %}
+    <article class="member" id="{{ person.name | slugify }}">
+      {%- if person.image %}
+      <img class="member-photo" src="/assets/images/people/{{ person.image }}" alt="" loading="lazy">
+      {%- endif %}
+      <div class="member-text">
+        <h2>{{ person.name }}</h2>
+        <p class="member-role">{{ person.title }}</p>
+        {%- if person.bio %}
+        {%- capture bio %}<p>{{ person.bio }}</p>{% endcapture %}
+        <div class="bio">{{ bio | replace: "<p></p>", "" }}</div>
+        {%- endif %}
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section section--pale" id="alumni">
+  <div class="wrap">
+    <h2>Alumni</h2>
+    <p class="alumni-note">Where people went next is a snapshot from when we last updated this list, so some of it will be out of date.</p>
+    <ul class="alumni-list">
+      {%- for person in site.data.alumni %}
+      <li class="alum">
+        <span class="alum-name">{{ person.name }}</span>
+        <span class="alum-role">{{ person.title }}</span>
+        {%- if person.bio %}
+        <span class="alum-bio">{{ person.bio }}</span>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
