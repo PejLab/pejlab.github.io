@@ -132,6 +132,25 @@ class SiteTest < Minitest::Test
     assert_includes html, 'twitter:card" content="summary_large_image"'
   end
 
+  SHARE_IMAGE = "https://pejlab.org/assets/images/share/pejlab-share.png"
+
+  def test_home_share_card
+    html = page("/")
+    assert_includes html, %(<title>PejLab | Genomic Data Modeling Lab</title>)
+    assert_includes html, %(og:title" content="PejLab | Genomic Data Modeling Lab")
+    assert_includes html, %(og:description" content="#{HERO_SENTENCE}")
+    assert_includes html, %(og:image" content="#{SHARE_IMAGE}")
+    assert_includes html, 'twitter:card" content="summary_large_image"'
+    assert_match(/og:image:alt" content="[^"]+"/, html)
+    assert File.exist?(File.join(SITE, "assets/images/share/pejlab-share.png"))
+  end
+
+  def test_pages_without_their_own_image_use_the_lab_card
+    html = page("/research/")
+    assert_includes html, %(og:image" content="#{SHARE_IMAGE}")
+    assert_includes html, 'twitter:card" content="summary_large_image"'
+  end
+
   HERO_SENTENCE = "Statistical machine learning for regulatory genomics at Seattle Children's Research Institute and the University of Washington."
   AREAS = ["Rare disease genomics", "Regulatory genomics", "Multimodal transcriptomics",
            "Complex trait genetics", "Deep learning and personal genomes"].freeze

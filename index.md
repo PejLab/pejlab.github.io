@@ -1,6 +1,7 @@
 ---
 layout: home
 title: Home
+full_title: PejLab | Genomic Data Modeling Lab
 permalink: /
 ---
 

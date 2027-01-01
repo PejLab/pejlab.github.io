@@ -16,7 +16,10 @@
 title: PejLab
 email: pejmanm@uw.edu
 description: >- # this means to ignore newlines until "baseurl:"
-  The PejLab at the Seattle Children's Research Institute and the University of Washington School of Medicine and Department of Genome Sciences
+  Statistical machine learning for regulatory genomics at Seattle Children's Research Institute and the University of Washington.
+# Link-preview card (WhatsApp, Slack, iMessage...) for pages without their own `image:`.
+share_image: /assets/images/share/pejlab-share.png
+share_image_alt: PejLab, Genomic Data Modeling Lab, Seattle Children's Research Institute and the University of Washington
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://pejlab.org" # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: pejminister
