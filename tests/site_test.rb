@@ -269,4 +269,25 @@ class SiteTest < Minitest::Test
     assert_includes text(e), members.last["name"]
     refute_includes e, "<img"
   end
+
+  def test_page_text_unchanged
+    INNER.each do |slug, url|
+      html = page(url)
+      title = text(html[/<div class="band-title[^"]*">.*?<\/div>/m].to_s)
+      baseline = File.read(File.join(ROOT, "tests/baseline/#{slug}.txt")).strip
+      expected = baseline.sub(/\A#{Regexp.escape(title)}\s*/i, "")
+      assert_equal expected, main_text(html), "#{url} text changed"
+    end
+  end
+
+  def test_no_inline_styles
+    ["/tools-and-data/", "/404.html"].each { |url| refute_includes page(url), "<style", url }
+  end
+
+  def test_classes_styled
+    css = page("/assets/css/site.css")
+    %w[.job-note .job-table .research-figure-side .projects-grid .project-card .github-link].each do |sel|
+      assert_match(/#{Regexp.escape(sel)}\b[^{]*\{/, css, "no rule for #{sel}")
+    end
+  end
 end

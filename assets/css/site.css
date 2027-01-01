@@ -185,6 +185,46 @@ hr { border: 0; border-top: 1px solid #D5E0DB; margin: 2em 0; }
 .alum-role { font-size: 15px; color: var(--muted); }
 .alum-bio { margin-top: 2px; font-size: 15px; color: var(--secondary); }
 
+/* Research page figures */
+.research-figure { display: block; width: min(100%, 380px); margin: 1.5rem auto; }
+.research-figure-side {
+  float: right;
+  width: 280px;
+  max-width: 45%;
+  margin: 0.25rem 0 1rem 1.75rem;
+}
+.prose h2 { clear: both; }
+.prose ul, .prose ol { clear: right; }
+
+/* Job ads */
+.job-note {
+  margin: 0 0 2rem;
+  padding: 14px 18px;
+  border-left: 4px solid var(--rule);
+  background: var(--pale);
+  color: var(--secondary);
+}
+.job-table thead { display: none; }
+.job-table td:first-child { width: 34%; padding-right: 24px; font-weight: 700; }
+.job-table strong { font-weight: 700; }
+
+/* Tools and data */
+.github-link { margin: 0 0 2rem; font-weight: 700; }
+.github-link a { display: inline-flex; align-items: center; gap: 8px; }
+.github-link .svg-icon { width: 18px; height: 18px; fill: currentColor; }
+.projects-grid { display: grid; gap: 40px; }
+.project-card {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: 24px;
+  padding-top: 20px;
+  border-top: 3px solid var(--rule);
+}
+.project-image { width: 160px; height: 120px; object-fit: contain; }
+.project-title { margin: 0 0 6px; font-size: 22px; }
+.project-description { margin: 0 0 10px; color: var(--secondary); }
+.project-links { font-weight: 500; color: var(--muted); }
+
 /* Footer */
 .site-footer { background: var(--evergreen); color: var(--on-dark); font-size: 15px; }
 .site-footer a { color: var(--mint); }
@@ -217,6 +257,9 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
   .member { grid-template-columns: 1fr; padding: 32px 0; }
   .member-photo { width: 140px; margin-bottom: 16px; }
   .member-text { grid-column: 1; }
+  .research-figure-side { float: none; display: block; width: min(100%, 320px); max-width: 100%; margin: 1.5rem auto; }
+  .project-card { grid-template-columns: 1fr; gap: 12px; }
+  .job-table td:first-child { width: auto; }
 }
 
 @media (max-width: 900px) {
