@@ -35,6 +35,8 @@ img { max-width: 100%; height: auto; }
 a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 a:hover { text-decoration-thickness: 2px; }
 a:focus-visible { outline: 2px solid var(--rule); outline-offset: 3px; border-radius: 2px; }
+.band a:focus-visible,
+.site-footer a:focus-visible { outline-color: var(--mint); }
 
 h1, h2, h3, h4 { color: var(--ink); line-height: 1.15; margin: 0 0 0.6em; }
 h2 { font-size: 36px; font-weight: 700; letter-spacing: -0.02em; margin-top: 1.6em; }
@@ -98,9 +100,10 @@ hr { border: 0; border-top: 1px solid #D5E0DB; margin: 2em 0; }
 /* Home: hero */
 .band-tracks {
   position: absolute;
+  /* starts just past the lede (max 36em at 21px = 756px) so it never sits under text */
+  left: calc(max(0px, (100vw - var(--wrap)) / 2) + var(--pad) + 800px);
   right: 0;
   top: 120px;
-  width: 37%;
   height: calc(100% - 150px);
   pointer-events: none;
 }
@@ -263,6 +266,6 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
   .job-table td:first-child { width: auto; }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1099px) {
   .band-tracks { display: none; }
 }

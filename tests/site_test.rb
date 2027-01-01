@@ -294,4 +294,21 @@ class SiteTest < Minitest::Test
   def test_embeds_fit_the_column
     assert_match(/\.prose iframe\s*\{[^}]*max-width:\s*100%/, page("/assets/css/site.css"))
   end
+
+  def css_rule(css, selector) = css[/(?:^|\})\s*#{Regexp.escape(selector)}\s*\{([^}]*)\}/m, 1]
+
+  def test_focus_ring_visible_on_dark
+    css = page("/assets/css/site.css")
+    rule = css[/\.band a:focus-visible,\s*\.site-footer a:focus-visible\s*\{([^}]*)\}/m, 1] or flunk("no dark focus rule")
+    assert_match(/outline-color:\s*var\(--mint\)/, rule)
+  end
+
+  def test_tracks_start_after_the_lede
+    css = page("/assets/css/site.css")
+    rule = css_rule(css, ".band-tracks") or flunk("no .band-tracks rule")
+    # lede is max 36em at 21px (756px) from the content edge; tracks start 800px past it
+    assert_match(/left:\s*calc\(max\(0px, \(100vw - var\(--wrap\)\) \/ 2\) \+ var\(--pad\) \+ 800px\)/, rule)
+    refute_match(/width:\s*\d+%/, rule)
+    assert_match(/@media \(max-width: 1099px\)\s*\{\s*\.band-tracks \{ display: none; \}/, css)
+  end
 end
