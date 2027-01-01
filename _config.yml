@@ -37,6 +37,8 @@ exclude:
   - Gemfile.preview
   - Gemfile.preview.lock
   - .ruby-version
+  - tests/
+  - vendor/
 
 header_pages:
   - index.md
