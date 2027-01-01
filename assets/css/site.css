@@ -195,6 +195,7 @@ hr { border: 0; border-top: 1px solid #D5E0DB; margin: 2em 0; }
 }
 .prose h2 { clear: both; }
 .prose ul, .prose ol { clear: right; }
+.prose iframe { max-width: 100%; border: 0; border-radius: 12px; }
 
 /* Job ads */
 .job-note {

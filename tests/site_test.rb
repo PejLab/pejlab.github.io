@@ -290,4 +290,8 @@ class SiteTest < Minitest::Test
       assert_match(/#{Regexp.escape(sel)}\b[^{]*\{/, css, "no rule for #{sel}")
     end
   end
+
+  def test_embeds_fit_the_column
+    assert_match(/\.prose iframe\s*\{[^}]*max-width:\s*100%/, page("/assets/css/site.css"))
+  end
 end
