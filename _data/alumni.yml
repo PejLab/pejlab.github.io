@@ -17,9 +17,6 @@
 - name: Mehreen Mughal
   title: Postdoc
 
-- name: Sarah Silverstein
-  title: MD-PhD Student
-
 - name: Congyu Hang
   title: Master's Student
   bio: >-
@@ -29,14 +26,15 @@
   title: Staff Scientist
   image: Eric_Rynes_gray.jpg
 
+- name: Carlos Avendaño
+  title: PhD Student rotation
+
+- name: Sarah Silverstein
+  title: MD-PhD Student (joint with the Bönnemann Lab, NIH)
+
 - name: Robert Vogel
   title: Staff Scientist
   image: robert_vogel.jpg
-
-- name: Shiyi Wang
-  title: PhD Student
-  bio: >-
-    Now: Bioinformatics Scientist at Scribe Therapeutics
 
 - name: Eric Lu
   title: Research Assistant
@@ -44,12 +42,23 @@
     Now: MIT Biomedical Engineering PhD program
 
 - name: Athena Tsu
-  title: Research Technician
+  title: Research Assistant
   bio: >-
     Now: NYU MD-PhD program
 
+- name: Ayomikun Akinrinade
+  title: PhD Student rotation
+
+- name: Shiyi Wang
+  title: PhD Student (joint with the Torbett Lab)
+  bio: >-
+    Now: Bioinformatics Scientist at Scribe Therapeutics
+
 - name: Nava Ehsan
-  title: Staff Scientist
+  title: Postdoc, then Staff Scientist
+
+- name: Mahdieh Labani
+  title: PhD Student (joint with the Rokny Lab, UNSW Sydney)
 
 - name: Mahdi Shafiei
   title: PhD Student rotation
@@ -59,15 +68,19 @@
   bio: >-
     Now: UC San Diego MS in Computer Science
 
+- name: Sarah Benkoussa
+  title: Undergraduate Researcher
+
+- name: Elise Flynn
+  title: PhD Student (joint with the Lappalainen Lab, Columbia University)
+
 - name: Marcela Mendoza
   title: Postdoc
   bio: >-
     Now: ECOSUR
 
-- name: Bence Kotis
-  title: Research Engineer
-  bio: >-
-    Now: Red Hat
+- name: Huiwen Lu
+  title: Graduate Student
 
 - name: Yuren Dong
   title: Intern
@@ -79,10 +92,30 @@
   bio: >-
     Now: Johns Hopkins MD-PhD Program
 
-- name: Christina Sousa
-  title: Adjunct Research Assistant
+- name: Jonah Einson
+  title: PhD Student (joint with the Lappalainen Lab, Columbia University)
+
+- name: Ahmad Alimadadi
+  title: Graduate Student
+
+- name: Anant Gandhi
+  title: Intern
 
 - name: Angela Hoang
   title: Intern
 
-- name: Charlene Miciano (UCSD)
+- name: Bence Kotis
+  title: Research Engineer
+  bio: >-
+    Now: Red Hat
+
+- name: Christina Sousa
+  title: Adjunct Research Assistant
+
+- name: Charlene Miciano
+  title: Intern
+  bio: >-
+    Now: Bioinformatics Programmer at the UC San Diego Center for Epigenomics
+
+- name: Zhiran Chen
+  title: Graduate Student

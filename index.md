@@ -22,8 +22,8 @@ permalink: /
     and the <a href="https://www.uwmedicine.org/school-of-medicine">University of Washington School of Medicine</a>,
     with affiliations in <a href="https://www.gs.washington.edu/">Genome Sciences</a>.
     Our work spans regulatory genomics, multimodal transcriptomics, complex trait genetics,
-    and transcriptome-forward approaches to rare disease. We are not currently running an open search,
-    but we are always interested in exceptional candidates.
+    and transcriptome-forward approaches to rare disease. We are currently hiring a
+    <a href="/join-us/">Data Scientist or Senior Data Scientist</a>, and we are always interested in exceptional candidates.
   </p>
   <div class="quick-links">
     <a href="/research/">Research</a>
