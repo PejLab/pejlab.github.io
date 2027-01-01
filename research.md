@@ -66,8 +66,8 @@ D Munro, N Ehsan, SM Esmaeili-Fard, A Gusev, AA Palmer, P Mohammadi.<br>
 D Munro, A Gusev, AA Palmer, P Mohammadi.<br>
 *American Journal of Human Genetics, 2026.*
 
-## Deep learning and allele-specific expression
+## Deep learning, allele-specific signals, and personalized medicine
 
-We are interested in how sequence-based deep learning models can complement mechanistic and statistical models in regulatory genomics. Our focus is on allele-specific expression, where personal-genome context and cis-regulatory variation offer a natural setting for studying how genetic variants change gene regulation within an individual.
+We are interested in how foundation models and other deep learning systems can be combined with mechanistic and statistical models in integrative genomics, rather than treated as stand-alone predictors. A particular emphasis is allele-specific signal, where personal-genome context, cis-regulatory variation, and transcriptome-derived measurements can be used together to evaluate what these models capture about regulatory function.
 
-This work builds on our long-standing research on allelic expression and regulatory effect sizes, and it remains grounded in interpretable biological and statistical models.
+This is an active area of work in the lab. We are exploring how sequence-based deep learning and foundation models can be fused with more conventional genomics models to improve interpretation of personal genomes and push the envelope in personalized medicine, while remaining grounded in interpretable biological and statistical structure.
