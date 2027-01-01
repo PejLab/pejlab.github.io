@@ -40,11 +40,17 @@ exclude:
   - tests/
   - vendor/
 
+scholar_url: &scholar https://scholar.google.com/citations?hl=en&user=PCZVnXYAAAAJ&view_op=list_works&sortby=pubdate
+
+# Main menu, in order. Each item is a title and a URL; "How to find us" is in the footer.
 header_pages:
-  - index.md
-  - research.md
+  - title: Research
+    url: /research/
+  - title: People
+    url: /people/
+  - title: Tools and data
+    url: /tools-and-data/
   - title: Publications
-    url: https://scholar.google.com/citations?hl=en&user=PCZVnXYAAAAJ&view_op=list_works&sortby=pubdate
-  - tools-and-data.md
-  - join-us.md
-  - find-us.md
+    url: *scholar
+  - title: Join us
+    url: /join-us/

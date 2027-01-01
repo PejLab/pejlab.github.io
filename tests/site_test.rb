@@ -73,4 +73,61 @@ class SiteTest < Minitest::Test
       assert_match(/<title>/, html, "#{url} has no <title>")
     end
   end
+
+  ORANGE = ["#fcb900", "#ff6900", "rgba(252,185,0", "rgba(255,105,0", "rgba(252, 185, 0", "rgba(255, 105, 0"].freeze
+  FONT_URL = "fonts.googleapis.com/css2?family=Schibsted+Grotesk"
+
+  def links(fragment)
+    fragment.scan(/<a\b([^>]*)>(.*?)<\/a>/m).map { |attrs, inner| [attrs[/href="([^"]*)"/, 1], text(inner)] }
+  end
+
+  def element(html, tag)
+    html[/<#{tag}\b.*?<\/#{tag}>/m] or flunk("no <#{tag}> element")
+  end
+
+  def test_nav_order
+    nav = links(element(page("/"), "nav"))
+    assert_equal ["Research", "People", "Tools and data", "Publications", "Join us"], nav.map(&:last)
+    assert_includes nav[3].first, "scholar.google.com"
+  end
+
+  def test_white_logo_in_header
+    header = element(page("/"), "header")
+    assert_includes header, 'src="/assets/images/PejLab_logo_white.png"'
+    assert File.exist?(File.join(SITE, "assets/images/PejLab_logo_white.png"))
+  end
+
+  def test_footer_links
+    URLS.each do |url|
+      footer = element(page(url), "footer")
+      ["pejmanm@uw.edu", "github.com/PejLab", "scholar.google.com", 'href="/find-us/"'].each do |needle|
+        assert_includes footer, needle, "#{url} footer lacks #{needle}"
+      end
+    end
+  end
+
+  def test_stylesheet
+    URLS.each do |url|
+      html = page(url)
+      assert_includes html, 'href="/assets/css/site.css"', url
+      assert_includes html, FONT_URL, url
+      refute_includes html, "/assets/main.css", url
+    end
+    css = page("/assets/css/site.css").downcase
+    assert_includes css, "#183a32"
+    ORANGE.each { |o| refute_includes css, o }
+  end
+
+  def test_inner_title_band
+    html = page("/research/")
+    assert_equal 1, html.scan(/<h1\b/).size
+    band_title = html[/<div class="band-title[^"]*">.*?<\/div>/m] or flunk("no .band-title")
+    assert_equal "Research", text(band_title[/<h1\b.*?<\/h1>/m])
+  end
+
+  def test_share_tags_kept
+    html = page("/join-us/data-scientist/")
+    assert_match(/og:image" content="[^"]*hiring-data-scientist-v2\.png"/, html)
+    assert_includes html, 'twitter:card" content="summary_large_image"'
+  end
 end

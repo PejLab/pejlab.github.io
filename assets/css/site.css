@@ -1,0 +1,123 @@
+/* pejlab.org: plain CSS (no Sass), so GitHub Pages copies it as is. */
+
+:root {
+  --evergreen: #183A32;
+  --ink: #17302A;
+  --secondary: #3A534B;
+  --muted: #4B6158;
+  --rule: #2E6B5B;
+  --link: #1E5B4C;
+  --mint: #A9DCCB;
+  --on-dark: #F2F6F4;
+  --on-dark-soft: #D3E2DC;
+  --pale: #F1F5F3;
+  --white: #FFFFFF;
+  --font: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap: 1240px;
+  --pad: 40px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--white);
+}
+
+img { max-width: 100%; height: auto; }
+
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--rule); outline-offset: 3px; border-radius: 2px; }
+
+h1, h2, h3, h4 { color: var(--ink); line-height: 1.15; margin: 0 0 0.6em; }
+h2 { font-size: 36px; font-weight: 700; letter-spacing: -0.02em; margin-top: 1.6em; }
+h3 { font-size: 21px; font-weight: 700; margin-top: 1.4em; }
+h4 { font-size: 17px; font-weight: 700; }
+p, ul, ol, table { margin: 0 0 1.1em; }
+hr { border: 0; border-top: 1px solid #D5E0DB; margin: 2em 0; }
+
+.wrap {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding-left: var(--pad);
+  padding-right: var(--pad);
+}
+
+.section { padding: 64px 0 80px; }
+.section--pale { background: var(--pale); }
+.section > .wrap > h2:first-child,
+.prose > :first-child { margin-top: 0; }
+
+.prose { max-width: 72ch; }
+
+/* Green band: header, then the home hero or an inner page title */
+.band {
+  position: relative;
+  overflow: hidden;
+  background: var(--evergreen);
+  color: var(--on-dark);
+}
+.band a { color: var(--on-dark); }
+
+.site-header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.site-logo { display: block; line-height: 0; }
+.site-logo img { height: 64px; width: auto; }
+
+.site-nav { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 16px; font-weight: 500; }
+.site-nav a { text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+.site-nav a:hover,
+.site-nav a[aria-current="page"] { border-bottom-color: var(--mint); }
+
+.band-title { position: relative; z-index: 1; padding-top: 40px; padding-bottom: 56px; }
+.band-title h1 {
+  margin: 0;
+  color: var(--on-dark);
+  font-size: 56px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+/* Footer */
+.site-footer { background: var(--evergreen); color: var(--on-dark); font-size: 15px; }
+.site-footer a { color: var(--mint); }
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 40px;
+  padding-top: 36px;
+  padding-bottom: 40px;
+}
+.footer-inner p { margin: 0; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: flex-start; }
+
+/* Tables (job ads use them for key facts) */
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; border-bottom: 1px solid #D5E0DB; }
+
+@media (max-width: 700px) {
+  :root { --pad: 20px; }
+  body { font-size: 16px; }
+  h2 { font-size: 28px; }
+  .site-logo img { height: 48px; }
+  .band-title h1 { font-size: 40px; }
+  .section { padding: 44px 0 56px; }
+}
